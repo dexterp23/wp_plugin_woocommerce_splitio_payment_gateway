@@ -1,1 +1,3 @@
-# wp_plugin_woocommerce_splitio_payment_gateway
+## About
+
+Wordpress plugin to add custom payment gateway to woocommerce.
